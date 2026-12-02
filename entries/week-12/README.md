@@ -16,6 +16,12 @@ This week I mainly focused on conducting user testing with the current prototype
 ▶ [Clip: P2 looking for pause/reset](./images/P2_Laurenz_no-pause-reset_01.mp4)<br>
 ▶ [Clip: P1 looking for pause/reset](./images/P1_Clinton_no-pause-reset_01.mp4)
 
+
+https://github.com/user-attachments/assets/fc205688-6d6e-4918-a8d1-ee6a5ab8b040
+
+
+
+
 **Form data:** 2/2 named a pause or reset button as the one thing they'd add. P2's most confusing moment was "No pause/restart button," and he expected Space to pause.
 
 #### 2. Testers expected the "New ball" sliders to change the ball already in play.
